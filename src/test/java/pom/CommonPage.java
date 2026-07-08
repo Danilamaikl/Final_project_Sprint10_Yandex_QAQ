@@ -20,6 +20,7 @@ public class CommonPage {
     private void deleteTextFromTextfield(By locator) {
         $(locator).isEnabled();
         $(locator).clear();
+        $(locator).click();
     }
 
     // Получить текст элемента
