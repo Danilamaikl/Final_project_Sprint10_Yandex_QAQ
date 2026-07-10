@@ -24,7 +24,7 @@
         <allure.adapter.version>2.24.0</allure.adapter.version>
         <allure.maven.version>2.12.0</allure.maven.version>
 
-        <selenide.version>7.2.3</selenide.version>
+        <selenide.version>6.19.1</selenide.version>
         <restassured.version>5.4.0</restassured.version>
 
         <webdrivermanager.version>5.7.0</webdrivermanager.version>
